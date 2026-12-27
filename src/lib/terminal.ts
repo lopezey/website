@@ -141,7 +141,7 @@ export function runTerminalCommand(
         { text: "  echo <text>          print text" },
         { text: "  history / clear      command history or clear output" },
         {
-          text: "hint: tab autocompletes, up/down recalls history, and secrets exist.",
+          text: "hint: tab autocompletes, up/down recalls history, and there are a few secrets.",
           tone: "muted",
         },
       ],
@@ -171,7 +171,7 @@ export function runTerminalCommand(
       return {
         lines: [
           {
-            text: "Making games. Building in Godot and TypeScript. Running AsaBot on my own hardware. I publish my games as Citradox.",
+            text: "I make games in Godot and other stuff in TypeScript, like AsaBot, an AI for Discord that runs on my own hardware. I publish my games as Citradox.",
           },
         ],
       };
@@ -179,7 +179,7 @@ export function runTerminalCommand(
     if (argLower === "log.md" || argLower === "log") {
       return {
         lines: ctx.logEntries.slice(0, 4).map((e) => ({
-          text: `${e.date}  ${e.project} — ${e.note}`,
+          text: `${e.date}  ${e.project}: ${e.note}`,
         })),
       };
     }
@@ -187,7 +187,7 @@ export function runTerminalCommand(
       return {
         lines: [
           {
-            text: `You found .secret. Nothing hidden here—just ${ctx.drawingsCount} drawings, ${ctx.photosCount} photos, and a plushie running on Unraid.`,
+            text: `You found .secret. It has ${ctx.drawingsCount} drawings, ${ctx.photosCount} photos and a plushie running on Unraid.`,
             tone: "accent",
           },
         ],
@@ -282,7 +282,7 @@ export function runTerminalCommand(
       return {
         lines: [
           {
-            text: "Permission granted. Check 'open work' to see what I've shipped.",
+            text: "Permission granted. Type 'open work' to see what I've made.",
             tone: "accent",
           },
         ],
@@ -302,7 +302,7 @@ export function runTerminalCommand(
     return {
       lines: [
         {
-          text: "PING asabot.unraid.local: 64 bytes — plushie online, hoarding Discord context.",
+          text: "PING asabot.unraid.local: 64 bytes. Plushie online, reading Discord.",
           tone: "accent",
         },
       ],
@@ -359,7 +359,7 @@ export function runTerminalCommand(
 
   if (lower === "konami") {
     return {
-      lines: [{ text: "↑ ↑ ↓ ↓ ← → ← → B A — +30 extra pixels.", tone: "accent" }],
+      lines: [{ text: "↑ ↑ ↓ ↓ ← → ← → B A. +30 extra pixels.", tone: "accent" }],
     };
   }
 

@@ -130,7 +130,7 @@ const allProjects: Project[] = [
         ],
       },
       {
-        heading: "The server behind it",
+        heading: "The server",
         body: [
           "Online play needed something to match people up and keep track of ratings. So I wrote a small server in TypeScript that runs on Cloudflare.",
         ],
@@ -150,7 +150,7 @@ const allProjects: Project[] = [
         ],
       },
       {
-        heading: "What shipped",
+        heading: "What's in it",
         body: ["It runs on Windows, macOS, Linux and SteamOS."],
         list: [
           "Four AI difficulties for solo play",
@@ -161,9 +161,9 @@ const allProjects: Project[] = [
         ],
       },
       {
-        heading: "Where it stands",
+        heading: "Since release",
         body: [
-          "Cribbage! is out on Steam and, for once, I can call one of my games finished. I still fix things when they come up, but most of my time goes into whatever I'm making next.",
+          "This is one game I can call finished. I still fix things when they come up, but I spend most of my time on newer projects.",
         ],
       },
     ],
@@ -171,10 +171,10 @@ const allProjects: Project[] = [
   {
     slug: "folly",
     kind: "game",
-    short: "A strategy game where one war plays out at every zoom level.",
+    short: "A strategy game where you can zoom from one fight out to the whole war.",
     title: "Folly",
     tagline:
-      "A real-time strategy game inspired by LEGO Battles and OpenFront. Zoom in to lead your troops, or zoom out to fight over the whole map.",
+      "A real-time strategy game inspired by LEGO Battles and OpenFront. You can lead your troops up close or play from a map of the whole war.",
     year: 2026,
     role: "Solo",
     status: "In progress",
@@ -226,7 +226,7 @@ const allProjects: Project[] = [
     ],
     body: [
       {
-        heading: "One war, two views",
+        heading: "Zooming in and out",
         body: [
           "Up close, Folly is about building a town, training troops and leading them yourself. Zoom out and the same match turns into a map of borders, with every soldier still on it. You can give orders and place buildings from either view.",
           "In Conquest, land changes hands when soldiers march in and take it. You win by holding most of the map or by being the last realm standing.",
@@ -259,7 +259,7 @@ const allProjects: Project[] = [
         ],
       },
       {
-        heading: "Where it stands",
+        heading: "How far along it is",
         body: [
           "Folly started as a small prototype that I'd put down. I came back to it and rebuilt most of it. It has a short campaign, skirmishes and Conquest now, and I'm still working on it.",
         ],
@@ -307,7 +307,7 @@ const allProjects: Project[] = [
           },
           {
             lead: "Fitting in",
-            text: "she picks up how the group talks, down to the slang and emoji",
+            text: "she picks up the slang and emoji the group uses",
           },
           {
             lead: "Memory",
@@ -341,7 +341,7 @@ const allProjects: Project[] = [
         heading: "Running her at home",
         body: [
           "The chat, speech and voice models all run locally: faster-whisper turns speech into text, Ollama writes the reply and Kokoro reads it out. On Windows a small tray app starts and stops everything, and on my Unraid server she's one Docker container.",
-          "Leave the models on auto and she picks ones that fit the machine, whether that's a GPU with 12 GB of VRAM or a CPU-only mini PC.",
+          "If you leave the models on auto, she picks ones that fit the machine. She can run on a GPU with 12 GB of VRAM or on a mini PC with no GPU.",
         ],
       },
     ],
@@ -352,7 +352,7 @@ const allProjects: Project[] = [
     short: "A HUD editor for YOMI Hustle where you can draw your own.",
     title: "Your Only HUD",
     tagline:
-      "A HUD editor for Your Only Move Is HUSTLE. Move, resize and recolor every piece, or draw your own from scratch.",
+      "A HUD editor for Your Only Move Is HUSTLE. You can move, resize and recolor every piece, or draw your own.",
     year: 2026,
     role: "Solo",
     status: "In progress",
@@ -574,7 +574,7 @@ const allProjects: Project[] = [
       {
         heading: "What it changes",
         body: [
-          "I wanted a Guilty Gear Strive-inspired HUD for YOMI Hustle that still felt native to the game's pixel art. It's purely visual, so it's safe for online matches and replays.",
+          "I wanted a Guilty Gear Strive-inspired HUD for YOMI Hustle that still fit the game's pixel art. It only changes how things look, so it's safe for online matches and replays.",
         ],
         list: [
           {
@@ -750,7 +750,7 @@ const allProjects: Project[] = [
     short: "A site for the musician Grim Lucius.",
     title: "Grim Lucius",
     tagline:
-      "A website I designed and built for the musician Grim Lucius, with his music, videos and releases all in one place.",
+      "A website I designed and built for the musician Grim Lucius, with his albums, videos and streaming links.",
     year: 2026,
     role: "Solo: design and build",
     status: "Live",
@@ -805,13 +805,13 @@ const allProjects: Project[] = [
       {
         heading: "The site",
         body: [
-          "I built this site for Grim Lucius around his music and artwork. I wanted everything in one place, and as few clicks as possible between finding an album and listening to it.",
+          "I built this site for Grim Lucius around his music and artwork. I wanted people to be able to find an album and start listening in as few clicks as possible.",
         ],
       },
       {
         heading: "What I built",
         body: [
-          "It's one dark page built around his latest release, with everything else further down.",
+          "It's one dark page with his latest release at the top and everything else further down.",
         ],
         list: [
           {
@@ -827,9 +827,9 @@ const allProjects: Project[] = [
         ],
       },
       {
-        heading: "Why it's here",
+        heading: "Designing for someone else",
         body: [
-          "Most things on this site I made for myself. This one was built around someone else's work, so the design had to feel like his while still making the music, albums and videos easy to find.",
+          "I made most of the things on this site for myself. This one was for another artist, so it had to look like his.",
         ],
       },
     ],
@@ -840,7 +840,7 @@ const allProjects: Project[] = [
     short: "A pet health records app I built with two classmates.",
     title: "PetChart",
     tagline:
-      "A pet health-record app for keeping vaccinations, medications, treatments and appointments in one place.",
+      "A pet health app that keeps track of vaccinations, medications, treatments and appointments.",
     year: 2025,
     role: "Team of three: I worked on the UI and some of the server",
     status: "Coursework",
@@ -948,11 +948,11 @@ const allProjects: Project[] = [
       {
         heading: "The project",
         body: [
-          "This was a class project I built with two classmates to make elementary school assignments feel more like a game. Finishing work earns XP, XP leads to levels, and students save up for rewards from their teacher. Teachers approve the work before any XP is handed out.",
+          "This was a class project I built with two classmates to make elementary school assignments feel more like a game. Students earn XP and level up by finishing work, and save up for rewards from their teacher. Teachers approve the work before any XP is handed out.",
         ],
       },
       {
-        heading: "Two sides of the same app",
+        heading: "Student and teacher screens",
         body: [
           "Students and teachers sign in to the same app, but each gets their own screens.",
         ],
@@ -970,7 +970,7 @@ const allProjects: Project[] = [
       {
         heading: "My part",
         body: [
-          "I worked on the frontend and UI. Students want to see their assignments and progress, and teachers need the controls behind all that. Most of my work was deciding what each side gets to see.",
+          "I worked on the frontend and UI. Most of that was deciding what students see and what teachers see.",
           "I also wrote parts of the Flask server: turning in and approving assignments, the leaderboard, and redeeming rewards.",
         ],
       },

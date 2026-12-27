@@ -74,7 +74,7 @@ export const photos: Photo[] = [
     title: "Bridge", // optional — empty shows "Untitled"
     taken: "2025-08-26",
     src: "/photo/bridge.webp",
-    alt: "Looking up the tower of a lit pedestrian suspension bridge at night, its cables fanning out in magenta and orange, a second tower glowing blue-green beyond.",
+    alt: "Looking up at the tower of a suspension footbridge at night, with its cables lit magenta and orange and a second tower lit blue-green behind it.",
     width: 1600,
     height: 2400,
     shot: {
@@ -90,7 +90,7 @@ export const photos: Photo[] = [
     title: "", // optional — empty shows "Untitled"
     taken: "2025-08-26",
     src: "/photo/park-path.webp",
-    alt: "A pale concrete path curving between planted beds and young trees in a park at night, lamplight catching the leaves overhead.",
+    alt: "A curved concrete path between planted beds and young trees in a park at night, with lamplight on the leaves above.",
     width: 2400,
     height: 1600,
     shot: {
@@ -106,7 +106,7 @@ export const photos: Photo[] = [
     title: "", // optional — empty shows "Untitled"
     taken: "2025-08-26",
     src: "/photo/riverfront.webp",
-    alt: "A tree-lined promenade at night, thrown out of focus, receding toward a brightly lit skyscraper with street lamps trailing away on either side.",
+    alt: "An out-of-focus walkway at night, with trees and street lamps on both sides and a brightly lit skyscraper at the end.",
     width: 2400,
     height: 1600,
     shot: {
@@ -138,7 +138,7 @@ export const photos: Photo[] = [
     title: "", // optional — empty shows "Untitled"
     taken: "2025-08-24",
     src: "/photo/skyline.webp",
-    alt: "The Omaha skyline seen from a distance across low green riverbank, a construction crane beside a half-built tower under flat summer cloud.",
+    alt: "The Omaha skyline from across a low green riverbank, with a construction crane next to a half-built tower on a cloudy summer day.",
     width: 2400,
     height: 1600,
     shot: {

@@ -3,7 +3,7 @@ import { ArtWall } from "@/components/ArtWall";
 
 export const metadata = pageMetadata(
   "Drawings",
-  "Character work and digital painting by Eder.",
+  "Drawings and digital paintings by Eder.",
   "/art/",
 );
 
@@ -14,8 +14,8 @@ export default function ArtPage() {
         <div className="wrap">
           <h1 className="t-display split split-on">Drawings</h1>
           <p className="t-prose-lg art-blurb">
-            Character work, studies, and digital painting. I make these mostly
-            because I enjoy making them.
+            Mostly characters, plus some studies and paintings. I draw these for
+            fun.
           </p>
         </div>
       </section>
