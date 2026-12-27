@@ -16,6 +16,12 @@ export type LogEntry = {
 
 export const log: LogEntry[] = [
   {
+    date: "2026-12-27",
+    project: "Gear HUD",
+    note: "Released 1.5 with two new character select styles, Ultimax and Strive (Alt), and damage numbers in the move preview.",
+    href: "/work/gear-hud/",
+  },
+  {
     date: "2026-12-26",
     project: "Folly",
     note: "Added a ten-second clip of my strategy game, and three new pictures.",

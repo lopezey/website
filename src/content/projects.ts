@@ -171,7 +171,8 @@ const allProjects: Project[] = [
   {
     slug: "folly",
     kind: "game",
-    short: "A strategy game where you can zoom from one fight out to the whole war.",
+    short:
+      "A strategy game where you can zoom from one fight out to the whole war.",
     title: "Folly",
     tagline:
       "A real-time strategy game inspired by LEGO Battles and OpenFront. You can lead your troops up close or play from a map of the whole war.",
@@ -552,6 +553,15 @@ const allProjects: Project[] = [
         originalOnly: true,
       },
       {
+        id: "select-strive-alt",
+        src: "/shots/gear-hud/select-strive-alt.webp",
+        caption: "Character select · Strive (Alt)",
+        alt: "The Strive (Alt) character select, with Ninja and Cowboy on either side, the match rules open between them and a row of bright portrait cards below.",
+        width: 1920,
+        height: 1080,
+        originalOnly: true,
+      },
+      {
         id: "select-ggxx",
         src: "/shots/gear-hud/select-ggxx.webp",
         caption: "Character select · GGXX Wheel",
@@ -565,6 +575,15 @@ const allProjects: Project[] = [
         src: "/shots/gear-hud/select-xrd.webp",
         caption: "Character select · Xrd Rev 2",
         alt: "The Xrd-style character select, with fighters in a honeycomb of hexagons and a red Random tile in the middle.",
+        width: 1920,
+        height: 1080,
+        originalOnly: true,
+      },
+      {
+        id: "select-ultimax",
+        src: "/shots/gear-hud/select-ultimax.webp",
+        caption: "Character select · Ultimax",
+        alt: "The Ultimax-style character select, with a slanted red strip of portraits between Ninja at the top left and Cowboy at the bottom right, over red shapes and white paint.",
         width: 1920,
         height: 1080,
         originalOnly: true,
@@ -583,7 +602,7 @@ const allProjects: Project[] = [
           },
           {
             lead: "LETHAL! warning",
-            text: "flashes on the health bar when the move preview ends in a KO",
+            text: "flashes on the health bar when the move preview ends in a KO, and the preview shows the damage",
           },
           {
             lead: "Two looks",
@@ -593,7 +612,10 @@ const allProjects: Project[] = [
             lead: "Callouts",
             text: "PUNISH, REVERSAL, whiffs, parries and more pop up at the side",
           },
-          { lead: "Character select", text: "Strive, GGXX Wheel or Xrd Rev 2" },
+          {
+            lead: "Character select",
+            text: "Strive, Strive (Alt), GGXX Wheel, Xrd Rev 2 or Ultimax",
+          },
           {
             lead: "Big moments",
             text: "Versus, DUEL 1, LET'S ROCK!, SLASH! and a COUNTER! that grows with the hit",
