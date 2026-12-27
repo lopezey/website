@@ -1966,6 +1966,11 @@ main {
   text-decoration: none;
 }
 
+.index-item-btn {
+  width: 100%;
+  text-align: left;
+}
+
 .index-title {
   --ox: 0px;
   overflow-wrap: break-word;

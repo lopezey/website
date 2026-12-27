@@ -1,3 +1,5 @@
+import { unlistedProjectHrefs } from "@/content/all-projects";
+
 /**
  * The home page log: dated notes on what changed, newest first. It replaces a
  * "Now" block that went stale between edits; a log is honest about its age
@@ -106,3 +108,7 @@ export const log: LogEntry[] = [
     href: "/art/?plate=applejack",
   },
 ];
+
+export const publicLog: LogEntry[] = log.filter(
+  (entry) => !unlistedProjectHrefs.has(entry.href),
+);

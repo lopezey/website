@@ -37,7 +37,6 @@ export const TERMINAL_COMMANDS = [
   "clear",
   "asabot",
   "cribbage",
-  "yomi",
   "sl",
   "sudo",
 ] as const;
@@ -58,7 +57,10 @@ function resolveRoute(
   target: string,
   projects: { slug: string; title: string }[],
 ): string | null {
-  const normalized = target.trim().toLowerCase().replace(/^\/+|\/+$/g, "");
+  const normalized = target
+    .trim()
+    .toLowerCase()
+    .replace(/^\/+|\/+$/g, "");
   if (!normalized && target.trim() === "/") return "/";
   if (target.trim() === "~") return "/";
   if (ROUTE_ALIASES[normalized]) return ROUTE_ALIASES[normalized];
@@ -135,7 +137,9 @@ export function runTerminalCommand(
         { text: "available commands:", tone: "accent" },
         { text: "  ls [-a]              list files & rooms" },
         { text: "  cat <file>           read about.txt, log.md, .secret" },
-        { text: "  open <room|slug>     jump to work, art, photos, or a project" },
+        {
+          text: "  open <room|slug>     jump to work, art, photos, or a project",
+        },
         { text: "  theme [light|dark]   switch site color theme" },
         { text: "  whoami / pwd / date  session info" },
         { text: "  echo <text>          print text" },
@@ -164,7 +168,9 @@ export function runTerminalCommand(
   if (cmd === "cat") {
     if (!argLower) {
       return {
-        lines: [{ text: "usage: cat <about.txt | log.md | .secret>", tone: "muted" }],
+        lines: [
+          { text: "usage: cat <about.txt | log.md | .secret>", tone: "muted" },
+        ],
       };
     }
     if (argLower === "about.txt" || argLower === "about") {
@@ -194,7 +200,9 @@ export function runTerminalCommand(
       };
     }
     return {
-      lines: [{ text: `cat: ${arg}: No such file or directory`, tone: "error" }],
+      lines: [
+        { text: `cat: ${arg}: No such file or directory`, tone: "error" },
+      ],
     };
   }
 
@@ -203,7 +211,10 @@ export function runTerminalCommand(
       return {
         lines: [
           {
-            text: `usage: ${cmd} <work | art | photos | ${ctx.projects.map((p) => p.slug).slice(0, 3).join(" | ")} | ...>`,
+            text: `usage: ${cmd} <work | art | photos | ${ctx.projects
+              .map((p) => p.slug)
+              .slice(0, 3)
+              .join(" | ")} | ...>`,
             tone: "muted",
           },
         ],
@@ -212,7 +223,9 @@ export function runTerminalCommand(
     const route = resolveRoute(arg, ctx.projects);
     if (!route) {
       return {
-        lines: [{ text: `${cmd}: ${arg}: no such room or project`, tone: "error" }],
+        lines: [
+          { text: `${cmd}: ${arg}: no such room or project`, tone: "error" },
+        ],
       };
     }
     return {
@@ -268,7 +281,12 @@ export function runTerminalCommand(
 
   if (cmd === "neofetch") {
     return {
-      lines: [{ text: "Already running above. Nice braille plushie, right?", tone: "muted" }],
+      lines: [
+        {
+          text: "Already running above. Nice braille plushie, right?",
+          tone: "muted",
+        },
+      ],
     };
   }
 
@@ -320,12 +338,6 @@ export function runTerminalCommand(
     };
   }
 
-  if (lower === "yomi" || lower === "hustle") {
-    return {
-      lines: [{ text: "Character Preload: 0ms frame advantage.", tone: "accent" }],
-    };
-  }
-
   if (cmd === "sl") {
     return {
       lines: [
@@ -359,7 +371,9 @@ export function runTerminalCommand(
 
   if (lower === "konami") {
     return {
-      lines: [{ text: "↑ ↑ ↓ ↓ ← → ← → B A. +30 extra pixels.", tone: "accent" }],
+      lines: [
+        { text: "↑ ↑ ↓ ↓ ← → ← → B A. +30 extra pixels.", tone: "accent" },
+      ],
     };
   }
 

@@ -2,3 +2,54 @@
   Strict-Transport-Security: max-age=31536000
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+
+/work/your-only-hud
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/work/your-only-hud/*
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/work/gear-hud
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/work/gear-hud/*
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/work/your-only-select
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/work/your-only-select/*
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/work/character-preload
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/work/character-preload/*
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/work/yomi-mods
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/work/yomi-mods/*
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/work/your-only-hud.webp
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/work/gear-hud.webp
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/work/yomi-mods.webp
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/work/character-preload.webp
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/shots/your-only-hud/*
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/shots/gear-hud/*
+  X-Robots-Tag: noindex, nofollow, noimageindex
+
+/shots/your-only-select/*
+  X-Robots-Tag: noindex, nofollow, noimageindex

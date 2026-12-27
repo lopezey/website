@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { DrawingTeaser } from "@/components/DrawingTeaser";
 import { HeroTerminal } from "@/components/HeroTerminal";
+import { HomeModsColumn } from "@/components/HomeModsColumn";
 import { Reveal } from "@/components/Reveal";
 import { photos } from "@/content/photos";
-import { log, type LogEntry } from "@/content/log";
+import { publicLog, type LogEntry } from "@/content/log";
 import { projectKinds, projects, type ProjectKind } from "@/content/projects";
+import { unlistedProjects } from "@/content/unlisted-projects";
 import { site } from "@/content/site";
 import { formatDate } from "@/lib/date";
 import { srcSetFor } from "@/lib/wall";
@@ -31,7 +33,7 @@ function LogRow({ entry }: { entry: LogEntry }) {
 }
 
 export default function Home() {
-  const olderLog = log.slice(LOG_SHOWN);
+  const olderLog = publicLog.slice(LOG_SHOWN);
 
   return (
     <>
@@ -53,12 +55,12 @@ export default function Home() {
               Log
             </h2>
             <p className="t-mono band-meta">
-              Updated {formatDate(log[0].date)}
+              Updated {formatDate(publicLog[0].date)}
             </p>
           </div>
 
           <ol className="log-list">
-            {log.slice(0, LOG_SHOWN).map((entry) => (
+            {publicLog.slice(0, LOG_SHOWN).map((entry) => (
               <Reveal as="li" key={`${entry.date}-${entry.project}`}>
                 <LogRow entry={entry} />
               </Reveal>
@@ -94,12 +96,21 @@ export default function Home() {
               Work
             </h2>
             <Link href="/work/" className="link t-mono">
-              All {projects.length} projects
+              All {projects.length + unlistedProjects.length} projects
             </Link>
           </div>
 
           <div className="index-grid">
             {(Object.keys(projectKinds) as ProjectKind[]).map((kind) => {
+              if (kind === "mod") {
+                return (
+                  <HomeModsColumn
+                    key={kind}
+                    count={unlistedProjects.length}
+                    shownLimit={WORK_SHOWN}
+                  />
+                );
+              }
               const items = projects.filter((p) => p.kind === kind);
               return (
                 <Reveal key={kind} className="index-col">

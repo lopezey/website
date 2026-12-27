@@ -28,7 +28,7 @@ export const site = {
 
   about: [
     "I'm Eder. I make games, websites, mods and a Discord bot. My game Cribbage! is out on Steam. It's an online card game for up to four players that I built in Godot and released under Citradox, which is currently just me.",
-    "Right now I'm working on Folly, a strategy game where you can lead a single fight or zoom out and run the whole war, and on AsaBot, an AI for Discord that runs on my own hardware. I've also been making mods for Your Only Move Is HUSTLE.",
+    "Right now I'm working on Folly, a strategy game where you can lead a single fight or zoom out and run the whole war, and on AsaBot, an AI for Discord that runs on my own hardware.",
     "On the web side I usually work in TypeScript and Next.js. I've built sites on my own and worked on team projects where I did the UI and some of the server code.",
     "I also draw, mostly characters, and take photos, usually close to home. Other than that I go to the gym, climb and fish.",
   ],

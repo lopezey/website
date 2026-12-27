@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 import { TerminalShell } from "@/components/TerminalShell";
 import { drawings } from "@/content/art";
 import { asabotBraille } from "@/content/asabot-braille";
-import { log } from "@/content/log";
+import { publicLog } from "@/content/log";
 import { photos } from "@/content/photos";
 import { projects } from "@/content/projects";
 import { site } from "@/content/site";
@@ -64,86 +64,86 @@ export function HeroTerminal() {
       projects={projects.map((p) => ({ slug: p.slug, title: p.title }))}
       drawingsCount={drawings.length}
       photosCount={photos.length}
-      logEntries={log.map((l) => ({
+      logEntries={publicLog.map((l) => ({
         date: l.date,
         project: l.project,
         note: l.note,
       }))}
     >
       <Prompt>neofetch</Prompt>
-        <div className="term-fetch">
-          <pre
-            className={`term-logo ${braille.className}`}
-            role="img"
-            aria-label="The AsaBot plushie as braille art"
-          >
-            {asabotBraille}
-          </pre>
-          <dl className="term-info">
-            <div className="term-host">
-              <span className="term-user">eder</span>@
-              <span className="term-user">lopezey</span>
-            </div>
-            <div className="term-dashes" aria-hidden="true">
-              -------------
-            </div>
-            <div>
-              <dt>Engine</dt>
-              <dd>Godot 4</dd>
-            </div>
-            <div>
-              <dt>Shell</dt>
-              <dd>TypeScript</dd>
-            </div>
-            <div>
-              <dt>Host</dt>
-              <dd>
-                Unraid, running <TermLink href="/work/asabot/">AsaBot</TermLink>
-              </dd>
-            </div>
-            <div>
-              <dt>Drawings</dt>
-              <dd>
-                <TermLink href="/art/">{drawings.length}</TermLink>
-              </dd>
-            </div>
-            <div>
-              <dt>Photos</dt>
-              <dd>
-                <TermLink href="/photos/">{photos.length}</TermLink>
-              </dd>
-            </div>
-            <div>
-              <dt>Uptime</dt>
-              <dd>last update {log[0].date}</dd>
-            </div>
-            <div className="term-swatches" aria-hidden="true">
-              {swatches.map((c) => (
-                <span key={c} style={{ background: c }} />
-              ))}
-            </div>
-          </dl>
-        </div>
+      <div className="term-fetch">
+        <pre
+          className={`term-logo ${braille.className}`}
+          role="img"
+          aria-label="The AsaBot plushie as braille art"
+        >
+          {asabotBraille}
+        </pre>
+        <dl className="term-info">
+          <div className="term-host">
+            <span className="term-user">eder</span>@
+            <span className="term-user">lopezey</span>
+          </div>
+          <div className="term-dashes" aria-hidden="true">
+            -------------
+          </div>
+          <div>
+            <dt>Engine</dt>
+            <dd>Godot 4</dd>
+          </div>
+          <div>
+            <dt>Shell</dt>
+            <dd>TypeScript</dd>
+          </div>
+          <div>
+            <dt>Host</dt>
+            <dd>
+              Unraid, running <TermLink href="/work/asabot/">AsaBot</TermLink>
+            </dd>
+          </div>
+          <div>
+            <dt>Drawings</dt>
+            <dd>
+              <TermLink href="/art/">{drawings.length}</TermLink>
+            </dd>
+          </div>
+          <div>
+            <dt>Photos</dt>
+            <dd>
+              <TermLink href="/photos/">{photos.length}</TermLink>
+            </dd>
+          </div>
+          <div>
+            <dt>Uptime</dt>
+            <dd>last update {publicLog[0].date}</dd>
+          </div>
+          <div className="term-swatches" aria-hidden="true">
+            {swatches.map((c) => (
+              <span key={c} style={{ background: c }} />
+            ))}
+          </div>
+        </dl>
+      </div>
 
-        <Prompt>cat about.txt</Prompt>
-        <h1 className="term-name split split-on">{site.headline}</h1>
-        <div className="term-bio">
-          {site.bio.map((para, i) => (
-            <p key={i}>
-              {para.map((part, j) =>
-                typeof part === "string" ? (
-                  part
-                ) : "em" in part ? (
-                  <em key={j}>{part.em}</em>
-                ) : (
-                  <TermLink key={j} href={part.href}>
-                    {part.text}
-                  </TermLink>
-                ),
-              )}
-            </p>
-          ))}
-        </div>
+      <Prompt>cat about.txt</Prompt>
+      <h1 className="term-name split split-on">{site.headline}</h1>
+      <div className="term-bio">
+        {site.bio.map((para, i) => (
+          <p key={i}>
+            {para.map((part, j) =>
+              typeof part === "string" ? (
+                part
+              ) : "em" in part ? (
+                <em key={j}>{part.em}</em>
+              ) : (
+                <TermLink key={j} href={part.href}>
+                  {part.text}
+                </TermLink>
+              ),
+            )}
+          </p>
+        ))}
+      </div>
     </TerminalShell>
   );
 }

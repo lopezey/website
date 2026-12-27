@@ -3,8 +3,12 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
+import { projects } from "@/content/projects";
+import { isPublicSitePath, markSiteAccess } from "@/lib/site-gate";
 import { PlateMenu } from "./PlateMenu";
 import { ThemeToggle } from "./ThemeToggle";
+
+const publicSlugs = projects.map((p) => p.slug);
 
 const links = [
   { href: "/work/", label: "Work" },
@@ -26,6 +30,11 @@ function isCurrent(pathname: string, href: string) {
  */
 export function Nav() {
   const pathname = usePathname();
+  useEffect(() => {
+    if (isPublicSitePath(pathname, publicSlugs)) {
+      markSiteAccess();
+    }
+  }, [pathname]);
   // The travel that drives the registration hairline beside the index.
   //
   // This runs in every engine. The CSS scroll-timeline version it replaced was
