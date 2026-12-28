@@ -11,13 +11,13 @@ import { ThemeToggle } from "./ThemeToggle";
 const publicSlugs = projects.map((p) => p.slug);
 
 const links = [
-  { href: "/work/", label: "Work" },
+  { href: "/work/", label: "Projects" },
   { href: "/art/", label: "Art" },
   { href: "/photos/", label: "Photos" },
   { href: "/#about", label: "About" },
 ];
 
-/** `/work/foo/` should still light up the Work plate. */
+/** `/work/foo/` should still light up the Projects plate. */
 function isCurrent(pathname: string, href: string) {
   if (href.startsWith("/#")) return false;
   return pathname === href || pathname.startsWith(href);

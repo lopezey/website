@@ -279,6 +279,13 @@ html.theme-changing .chip {
   margin: 0;
 }
 
+/* "PROJECTS" at the minimum size is wider than the smallest phones. */
+@media (max-width: 22.25rem) {
+  .t-display {
+    font-size: 2.5rem;
+  }
+}
+
 /* A heading whose longest word cannot break. "PHOTOGRAPHS" sets 9.9x its own
    font size wide, which overflows the measure at every width below about
    1230px, and `overflow-x: clip` on the page then shears it off. Fitting the
@@ -1242,6 +1249,20 @@ main {
 
   main {
     padding-top: 5.75rem;
+  }
+}
+
+/* The four plates and the theme toggle share one row; on the smallest phones
+   they only fit set a little tighter. */
+@media (max-width: 22.25rem) {
+  .nav-index-col,
+  .nav-index-list {
+    gap: 0.8rem;
+  }
+
+  .nav-item,
+  .nav-toggle {
+    letter-spacing: 0.04em;
   }
 }
 

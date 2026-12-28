@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (project.unlisted) {
     return {
-      title: "Work",
+      title: "Projects",
       description: "Project details available from lopezey.com.",
       openGraph: null,
       twitter: null,

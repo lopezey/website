@@ -2,7 +2,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { WorkGrid } from "@/components/WorkGrid";
 
 export const metadata = pageMetadata(
-  "Work",
+  "Projects",
   "Games, a Discord bot, game mods and websites I've made.",
   "/work/",
 );
@@ -12,7 +12,7 @@ export default function WorkIndex() {
     <>
       <section className="art-head">
         <div className="wrap">
-          <h1 className="t-display split split-on">Work</h1>
+          <h1 className="t-display split split-on">Projects</h1>
           <p className="t-prose-lg art-blurb">
             Games I&apos;ve made in Godot (released under Citradox), a Discord
             bot, some mods, and the occasional website.

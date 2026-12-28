@@ -21,7 +21,7 @@ export function ProjectArticle({ project, prev, next, backLink }: Props) {
         <div className="wrap">
           {backLink ?? (
             <Link href="/work/" className="link t-mono">
-              ← All work
+              ← All projects
             </Link>
           )}
 

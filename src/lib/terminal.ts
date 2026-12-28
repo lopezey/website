@@ -65,7 +65,7 @@ function resolveRoute(
   if (target.trim() === "~") return "/";
   if (ROUTE_ALIASES[normalized]) return ROUTE_ALIASES[normalized];
 
-  const cleanSlug = normalized.replace(/^work\//, "");
+  const cleanSlug = normalized.replace(/^(?:work|projects)\//, "");
   const match = projects.find(
     (p) =>
       p.slug.toLowerCase() === cleanSlug ||
@@ -99,7 +99,12 @@ export function autocompleteTerminal(
   }
 
   if (cmd === "open" || cmd === "cd") {
-    const targets = ["work", "art", "photos", ...projects.map((p) => p.slug)];
+    const targets = [
+      "projects",
+      "art",
+      "photos",
+      ...projects.map((p) => p.slug),
+    ];
     const match = targets.find((t) => t.startsWith(arg));
     return match ? `${cmd} ${match}` : null;
   }
@@ -138,7 +143,7 @@ export function runTerminalCommand(
         { text: "  ls [-a]              list files & rooms" },
         { text: "  cat <file>           read about.txt, log.md, .secret" },
         {
-          text: "  open <room|slug>     jump to work, art, photos, or a project",
+          text: "  open <room|slug>     jump to projects, art, photos, or one project",
         },
         { text: "  theme [light|dark]   switch site color theme" },
         { text: "  whoami / pwd / date  session info" },
@@ -157,7 +162,7 @@ export function runTerminalCommand(
     const items = [
       "about.txt",
       "log.md",
-      "work/",
+      "projects/",
       "art/",
       "photos/",
       ...(showHidden ? [".secret"] : []),
@@ -211,7 +216,7 @@ export function runTerminalCommand(
       return {
         lines: [
           {
-            text: `usage: ${cmd} <work | art | photos | ${ctx.projects
+            text: `usage: ${cmd} <projects | art | photos | ${ctx.projects
               .map((p) => p.slug)
               .slice(0, 3)
               .join(" | ")} | ...>`,
@@ -300,7 +305,7 @@ export function runTerminalCommand(
       return {
         lines: [
           {
-            text: "Permission granted. Type 'open work' to see what I've made.",
+            text: "Permission granted. Type 'open projects' to see what I've made.",
             tone: "accent",
           },
         ],
@@ -391,7 +396,10 @@ export function runTerminalCommand(
   if (cmd === "exit" || cmd === "quit") {
     return {
       lines: [
-        { text: "There is no escape. Try 'open work' instead.", tone: "muted" },
+        {
+          text: "There is no escape. Try 'open projects' instead.",
+          tone: "muted",
+        },
       ],
     };
   }

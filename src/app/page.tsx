@@ -85,15 +85,15 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---- Work: an index by kind -------------------------------------
+      {/* ---- Projects: an index by kind ---------------------------------
           One column per kind of thing, so the range is visible before any
-          single project is. The Work page has the covers. */}
+          single project is. The Projects page has the covers. */}
       <section className="section home-section" aria-labelledby="work-h">
         <div className="wrap">
           <div className="rule-ticked" />
           <div className="band-head">
             <h2 id="work-h" className="t-head split split-on">
-              Work
+              Projects
             </h2>
             <Link href="/work/" className="link t-mono">
               All {projects.length + unlistedProjects.length} projects
