@@ -25,6 +25,12 @@ export const log: LogEntry[] = [
   },
   {
     date: "2026-12-26",
+    project: "AsaBot",
+    note: "Taught her to look up game tips, pass messages on to friends and answer sooner.",
+    href: "/work/asabot/",
+  },
+  {
+    date: "2026-12-26",
     project: "Folly",
     note: "Added a ten-second clip of my strategy game, and three new pictures.",
     href: "/work/folly/",
