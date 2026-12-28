@@ -61,12 +61,6 @@ export const log: LogEntry[] = [
   },
   {
     date: "2026-12-22",
-    project: "Your Only HUD",
-    note: "Put my HUD editor for YOMI Hustle on GitHub.",
-    href: "/work/your-only-hud/",
-  },
-  {
-    date: "2026-12-22",
     project: "Gear HUD",
     note: "Released 1.1.1 on the Steam Workshop, with a choice of pixel or Guilty Gear Strive looks and a crash fix.",
     href: "/work/gear-hud/",
@@ -94,12 +88,6 @@ export const log: LogEntry[] = [
     project: "Your Only Select",
     note: "Pushed an update to the Steam Workshop.",
     href: "/work/your-only-select/",
-  },
-  {
-    date: "2026-12-16",
-    project: "Character Preload",
-    note: "Made a second YOMI mod that loads your usual custom characters in the background.",
-    href: "/work/character-preload/",
   },
   {
     date: "2026-11-03",

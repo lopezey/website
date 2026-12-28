@@ -30,18 +30,11 @@ function check(label, fn) {
     failures.push(`${label}: ${error.message}`);
   }
 }
-const UNLISTED_SLUGS = [
-  "your-only-hud",
-  "gear-hud",
-  "your-only-select",
-  "character-preload",
-];
+const UNLISTED_SLUGS = ["gear-hud", "your-only-select"];
+const REMOVED_SLUGS = ["your-only-hud", "character-preload"];
 const UNLISTED_ASSETS = [
-  "/work/your-only-hud.webp",
   "/work/gear-hud.webp",
   "/work/yomi-mods.webp",
-  "/work/character-preload.webp",
-  "/shots/your-only-hud/*",
   "/shots/gear-hud/*",
   "/shots/your-only-select/*",
 ];
@@ -194,6 +187,24 @@ check("sitemap", () => {
       !sitemap.includes(`<loc>${url}</loc>`),
       `Unlisted URL must not be in sitemap: ${url}`,
     );
+  for (const slug of REMOVED_SLUGS) {
+    assert.ok(
+      !existsSync(join(root, "work", slug, "index.html")),
+      `Removed mod page must not be exported: /work/${slug}/`,
+    );
+    assert.ok(
+      !existsSync(join(root, "work", `${slug}.webp`)),
+      `Removed mod cover must not exist: /work/${slug}.webp`,
+    );
+    assert.ok(
+      !existsSync(join(root, "shots", slug)),
+      `Removed mod shots dir must not exist: /shots/${slug}`,
+    );
+    assert.ok(
+      !sitemap.includes(`/work/${slug}/`),
+      `Removed mod URL must not be in sitemap: /work/${slug}/`,
+    );
+  }
   for (const slug of UNLISTED_SLUGS) {
     assert.ok(
       headers.includes(

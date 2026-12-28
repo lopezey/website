@@ -7,106 +7,6 @@ import type { Project } from "./projects";
  */
 const allUnlistedProjects: Project[] = [
   {
-    slug: "your-only-hud",
-    kind: "mod",
-    unlisted: true,
-    short: "A HUD editor for YOMI Hustle where you can draw your own.",
-    title: "Your Only HUD",
-    tagline:
-      "A HUD editor for Your Only Move Is HUSTLE. You can move, resize and recolor every piece, or draw your own.",
-    year: 2026,
-    role: "Solo",
-    status: "In progress",
-    stack: ["Godot", "GDScript"],
-    links: {
-      repo: "https://github.com/lopezey/YourOnlyHUD",
-    },
-    cover: {
-      src: "/work/your-only-hud.webp",
-      alt: "A YOMI Hustle match between Ninja and Cowboy with a HUD made in the editor: slanted yellow health bars, blue Burst bars, spiked portrait frames and a spiked timer in the center.",
-      width: 1280,
-      height: 720,
-    },
-    shots: [
-      {
-        id: "cover",
-        src: "/work/your-only-hud.webp",
-        caption: "In a match",
-        alt: "A YOMI Hustle match between Ninja and Cowboy with a HUD made in the editor: slanted yellow health bars, blue Burst bars, spiked portrait frames and a spiked timer in the center.",
-        width: 1280,
-        height: 720,
-        originalOnly: true,
-      },
-      {
-        id: "preview",
-        src: "/shots/your-only-hud/preview.webp",
-        caption: "Moving things in Preview",
-        alt: "The preview screen with Player 2's Super meter selected in a green outline, ready to drag, above buttons for mirroring and resetting it.",
-        width: 1280,
-        height: 720,
-        originalOnly: true,
-      },
-      {
-        id: "editor",
-        src: "/shots/your-only-hud/editor.webp",
-        caption: "Editing the Burst bar",
-        alt: "The editor open on the Burst bar: a color picker on the left and shape buttons such as Slanted, Notched and Spiked under a large preview.",
-        width: 1280,
-        height: 720,
-        originalOnly: true,
-      },
-      {
-        id: "advanced",
-        src: "/shots/your-only-hud/advanced.webp",
-        caption: "Drawing a shape",
-        alt: "The drawing screen: a green spiked shape on a pixel canvas, with the finished timer frame shown small on the left.",
-        width: 1280,
-        height: 720,
-        originalOnly: true,
-      },
-    ],
-    body: [
-      {
-        heading: "What you can change",
-        body: [
-          "I wanted people to be able to build their own HUD instead of picking from presets. The editor is in the game under Customize > HUD Styles, and it looks like the game's own menus.",
-        ],
-        list: [
-          {
-            lead: "Every piece",
-            text: "health bars, portraits, names, meters and the timer",
-          },
-          {
-            lead: "Drawing",
-            text: "make shapes pixel by pixel, with the same tools and shortcuts as Aseprite",
-          },
-          {
-            lead: "Layout",
-            text: "drag and resize in a preview of the whole HUD, then mirror it to the other side",
-          },
-          {
-            lead: "Effects",
-            text: "low health colors, pulsing, damage trails, gradients and more",
-          },
-          {
-            lead: "Your own art",
-            text: "import PNGs for bars, frames and icons",
-          },
-          {
-            lead: "Sharing",
-            text: "save as many styles as you want and share them as codes",
-          },
-        ],
-      },
-      {
-        heading: "Playing with it",
-        body: [
-          "It only runs on your side, so your opponent doesn't need it to play online. If a custom fighter comes with its own HUD, mine turns off on that side and lets theirs show.",
-        ],
-      },
-    ],
-  },
-  {
     slug: "gear-hud",
     kind: "mod",
     unlisted: true,
@@ -123,7 +23,6 @@ const allUnlistedProjects: Project[] = [
       live: "https://steamcommunity.com/sharedfiles/filedetails/?id=3860118776",
       liveLabel: "Get it on the Workshop",
       modio: "https://mod.io/g/youronlymoveishustle/m/gear-hud",
-      repo: "https://github.com/lopezey/GearHUD",
     },
     cover: {
       src: "/work/gear-hud.webp",
@@ -246,7 +145,6 @@ const allUnlistedProjects: Project[] = [
     links: {
       live: "https://steamcommunity.com/sharedfiles/filedetails/?id=3857049783",
       liveLabel: "Get it on the Workshop",
-      repo: "https://github.com/lopezey/YourOnlySelect",
     },
     cover: {
       src: "/work/yomi-mods.webp",
@@ -320,39 +218,6 @@ const allUnlistedProjects: Project[] = [
         heading: "For character mod authors",
         body: [
           "If you make character mods, you can ship your own wordmark and roster portrait by dropping PNGs next to your scene file. If you don't, the mod uses the fighter's name and their normal portrait.",
-        ],
-      },
-    ],
-  },
-  {
-    slug: "character-preload",
-    kind: "mod",
-    unlisted: true,
-    short: "Loads your usual custom fighters in the background.",
-    title: "Character Preload",
-    tagline:
-      "A mod for Your Only Move Is HUSTLE that loads your most-played custom fighters while you're choosing a character.",
-    year: 2026,
-    role: "Solo",
-    status: "Released",
-    stack: ["Godot", "GDScript"],
-    links: {
-      live: "https://github.com/lopezey/CharacterPreload/releases/latest",
-      liveLabel: "Download",
-      repo: "https://github.com/lopezey/CharacterPreload",
-    },
-    cover: {
-      src: "/work/character-preload.webp",
-      alt: "The words Character Preload in large pixel letters, with the last two letters still dark like an unfinished loading bar. Below them stand five fighters: three in full color, one half filled in and one still a dark silhouette.",
-      width: 1920,
-      height: 1080,
-    },
-    body: [
-      {
-        heading: "How it works",
-        body: [
-          "I made this for players with a lot of custom characters installed. By the time you click on a fighter you play often, they can be ready to go as quickly as a base character. If you pick someone else, your click takes priority over anything loading in the background.",
-          "You can set a memory limit in Mod Options. If the game marks a character cache as broken, the mod deletes it the next time you launch.",
         ],
       },
     ],
