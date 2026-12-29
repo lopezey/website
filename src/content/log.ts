@@ -18,6 +18,12 @@ export type LogEntry = {
 
 export const log: LogEntry[] = [
   {
+    date: "2026-12-28",
+    project: "Cribbage!",
+    note: "Released a big update on Steam. You can count your own hands, play with Muggins, and everything has a new look.",
+    href: "/work/cribbage/",
+  },
+  {
     date: "2026-12-27",
     project: "Gear HUD",
     note: "Released 1.5 with two new character select styles, Ultimax and Strive (Alt), and damage numbers in the move preview.",

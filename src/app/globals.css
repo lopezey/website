@@ -1252,6 +1252,97 @@ main {
   }
 }
 
+/* --------------------------------------------------------------------------
+   Laptops and tablets.
+
+   The index is about 7rem wide and the page column is 78rem, so until there is
+   a margin to put it in, it would sit on top of the pictures. Up to that width
+   it joins the wordmark on one line at the top instead.
+   -------------------------------------------------------------------------- */
+
+@media (min-width: 46.01rem) and (max-width: 95rem) {
+  .nav {
+    --nav-h: 3.75rem;
+  }
+
+  .nav::before {
+    content: "";
+    position: fixed;
+    inset: 0 0 auto;
+    height: var(--nav-h);
+    background: color-mix(in srgb, var(--ground) 92%, transparent);
+    backdrop-filter: saturate(140%) blur(9px);
+  }
+
+  .nav-imprint::before,
+  .nav-index::before,
+  .nav-mark-tl,
+  .nav-mark-tr {
+    display: none;
+  }
+
+  .nav-imprint {
+    top: 0;
+    height: var(--nav-h);
+  }
+
+  .nav-index {
+    top: 0;
+    bottom: auto;
+    height: var(--nav-h);
+    align-items: center;
+  }
+
+  .nav-index-col,
+  .nav-index-list {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .nav-item,
+  .nav-toggle {
+    min-height: 2.75rem;
+    margin-top: 0;
+  }
+
+  .nav-item:hover,
+  .nav-item:focus-visible,
+  .nav-item[aria-current="page"] {
+    transform: none;
+  }
+
+  .nav-registration {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: var(--nav-h);
+    width: auto;
+    height: 1px;
+  }
+
+  .nav-registration::before,
+  .nav-registration::after {
+    width: 100%;
+    height: 2px;
+    transform-origin: left;
+    transform: scaleX(var(--scroll-p, 0));
+  }
+
+  .nav-registration::before {
+    transform: scaleX(calc(var(--scroll-p, 0) * 0.94));
+  }
+
+  /* The whole index is already on this line. */
+  .nav-slug {
+    display: none;
+  }
+
+  .footer {
+    padding-bottom: 4rem;
+  }
+}
+
 /* The four plates and the theme toggle share one row; on the smallest phones
    they only fit set a little tighter. */
 @media (max-width: 22.25rem) {
@@ -1275,7 +1366,7 @@ main {
 }
 
 /* At the end of the page the contact links come to rest above the index. */
-@media (min-width: 46.01rem) {
+@media (min-width: 95.01rem) {
   .footer {
     padding-bottom: 13.5rem;
   }

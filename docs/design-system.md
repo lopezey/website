@@ -121,6 +121,10 @@ the other plates out on hover, click or keyboard, as a second way around; it is
 hidden below 56rem. Below 46rem both move to a two-line strip at the top.
 Labels (`.t-mono`) are 13px and label links answer taps past their text.
 
+That needs a margin to sit in. Below 95rem there isn't one, and the index would
+cover the pictures, so from 46rem to 95rem it joins the wordmark on one line at
+the top.
+
 **The drawings wall** (`.gallery-drawing`) hangs three to a row from 56rem, at
 three sizes and staggered heights, and two across below that with the right
 column lower. The lightbox is where a drawing is seen large.
